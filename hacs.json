@@ -1,0 +1,7 @@
+{
+  "name": "RPi GPIO frequency sensor",
+  "content_in_root": false,
+  "domains": ["rpi_hz"],
+  "homeassistant": "2025.0",
+  "render_readme": true
+}
